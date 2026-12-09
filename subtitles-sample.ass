@@ -1,0 +1,25 @@
+[Script Info]
+Title: The Landlady's Ledger Episodes 1-3
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,36,36,120,1
+Style: Title,Arial,54,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,5,36,36,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.90,0:00:10.20,Default,,0,0,0,,I'll sign the divorce.
+Dialogue: 0,0:00:10.90,0:00:18.20,Default,,0,0,0,,Eighty-six yuan for groceries? Living off my son and you can't even budget!
+Dialogue: 0,0:00:18.90,0:00:26.20,Default,,0,0,0,,Time is worthless for someone who doesn't work.
+Dialogue: 0,0:00:26.90,0:00:34.20,Default,,0,0,0,,She kept every receipt. For three years.
+Dialogue: 0,0:00:34.90,0:00:42.20,Default,,0,0,0,,A hundred thousand yuan. Severance for the three years I fed you. Don't make a scene.
+Dialogue: 0,0:00:42.90,0:00:51.20,Default,,0,0,0,,Zhi, Yanzhou's startup is stressful. He needs a partner, not a full-time maid.
+Dialogue: 0,0:00:51.90,0:01:00.20,Default,,0,0,0,,A full-time maid? You've been awfully punctual paying rent to "Landlady Lin."
+Dialogue: 0,0:01:00.90,0:01:09.20,Default,,0,0,0,,Why bring up Ms. Lin? She owns my office and Man's apartment—nothing to do with you.
+Dialogue: 0,0:01:09.90,0:01:17.20,Default,,0,0,0,,Three years earlier.
+Dialogue: 0,0:01:32.90,0:01:40.20,Default,,0,0,0,,First deed: the marital home we've lived in for three years.
+Dialogue: 0,0:01:40.90,0:01:51.20,Default,,0,0,0,,Second: your office building. Third: Miss Xu's riverview apartment. All bought in full before we married.
